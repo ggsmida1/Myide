@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# local test vaults
+/vault/
+
+.vscode
+
+
+# site (Cloudflare Pages output)
+/site/book/
+/target/
+/dist-app/
+
+# sidecar executable and its build output
+/src-tauri/binaries/
+/sidecar/dist/
+
+# demo mode and the recorder stay local; only the finished gif and mp4 (site/assets/demo.*) are committed
+/src/demo/
+/scripts/demo/
+/scripts/record-demo.mjs
+/demo.just
+/demo-out/
+
+# dev.to article drafts
+/devto/
+
+# bun build leftovers
+.*.bun-build

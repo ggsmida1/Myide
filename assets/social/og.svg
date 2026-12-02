@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <clipPath id="shot"><rect x="64" y="288" width="1072" height="487" rx="12"/></clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <g transform="translate(64 38) scale(0.30) translate(-90 -93)">
+      <path d="M122 330 V130 L232 246 L342 130 V392 M290 340 L342 392 L394 340" fill="none" stroke="#5fd0e6" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="174" y="118" font-size="92" font-weight="700" fill="#f8fafc" letter-spacing="-2.5">Marq</text>
+    <text x="64" y="190" font-size="38" font-weight="600" fill="#f8fafc">Run agents. Keep everything.</text>
+    <text x="64" y="234" font-size="22" fill="#94a3b8">A Markdown knowledge base and an IDE for coding agents, in one app.</text>
+  </g>
+  <rect x="63" y="287" width="1074" height="489" rx="13" fill="none" stroke="#3d4a5c" stroke-width="2"/>
+  <image href="screenshot.jpg" xlink:href="screenshot.jpg" x="64" y="288" width="1072" height="447" clip-path="url(#shot)"/>
+</svg>
