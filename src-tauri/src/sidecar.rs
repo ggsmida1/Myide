@@ -563,6 +563,11 @@ fn spawn(app: AppHandle) -> Result<mpsc::UnboundedSender<String>> {
             (c, script.clone())
         }
     };
+    #[cfg(windows)]
+    {
+        const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+        cmd.creation_flags(CREATE_NO_WINDOW);
+    }
     if let Some(url) = crate::config::ollama_url() {
         cmd.env("OLLAMA_HOST", url);
     }

@@ -29,8 +29,11 @@ const target = TARGETS[triple];
 if (!target) throw new Error(`no bun target for ${triple}; known: ${Object.keys(TARGETS).join(", ")}`);
 
 mkdirSync(binaries, { recursive: true });
-const out = join(binaries, `marq-sidecar-${triple}${triple.includes("windows") ? ".exe" : ""}`);
-execFileSync("bun", ["build", join(here, "main.ts"), "--compile", `--target=${target}`, "--outfile", out], {
+const windows = triple.includes("windows");
+const out = join(binaries, `marq-sidecar-${triple}${windows ? ".exe" : ""}`);
+const args = ["build", join(here, "main.ts"), "--compile", `--target=${target}`, "--outfile", out];
+if (windows) args.push("--windows-hide-console");
+execFileSync("bun", args, {
   stdio: "inherit",
   cwd: here,
   shell: process.platform === "win32",
